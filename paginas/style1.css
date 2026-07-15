@@ -1,0 +1,26 @@
+h1{
+    text-align: center;
+    font-size: 55px;
+}
+
+h2{
+    text-align: center;
+}
+
+p{
+text-decoration: underline;
+font-size: 23px;
+color: rgb(196, 137, 171);
+}
+
+
+p2{
+    text-decoration: underline;
+    font-size: 23px;
+    color: rgb(196, 137, 171);
+    text-align: center;
+}
+
+li{
+    font-size: 20px;
+}
